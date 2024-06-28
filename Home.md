@@ -14,3 +14,4 @@ lawer-llm: **罪恶克星**大模型
 ## 参考与阅读
 - https://github.com/langchain-ai/rag-from-scratch/tree/main
 - https://github.com/mlabonne/llm-course
+- https://github.com/billvsme/law_ai
